@@ -145,10 +145,12 @@ body {
 }
 
 .disclosure-highlight {
+  display: inline-block;
+  margin-top: 6px;
   color: var(--text-primary);
   font-weight: 600;
   background: #e4e4e7;
-  padding: 1px 5px;
+  padding: 2px 7px;
   border-radius: 4px;
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -248,6 +250,65 @@ body {
   font-size: 0.76rem;
   line-height: 1.4;
   color: var(--text-muted);
+}
+
+/* Compact Collapsible FAQ Card */
+.faq-card {
+  padding: 20px 24px 12px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.faq-item {
+  border-top: 1px solid var(--card-border);
+  padding: 12px 0;
+}
+
+.faq-item:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.faq-q {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+.faq-q::-webkit-details-marker {
+  display: none;
+}
+
+.faq-q::after {
+  content: '+';
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: transform 160ms ease;
+}
+
+.faq-item[open] .faq-q::after {
+  content: '−';
+  color: var(--text-primary);
+}
+
+.faq-a {
+  margin: 8px 0 2px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
 }
 
 /* Subtle Footer Line */
