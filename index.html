@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sephora $100 Product Reviewer</title>
+  <meta name="description" content="Opportunity to qualify for a $100 Sephora reward through Rewards Giant USA, plus a potential $100 product reviewer bonus. U.S. residents only. Qualifying deals and verification required." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=bw5" />
+</head>
+<body>
+  <!-- Top Brand Banner (Pure Black, Zero Distractions) -->
+  <header class="top-banner">
+    <div class="banner-inner">
+      <div class="brand-wordmark" aria-label="Sephora $100 Product Reviewer">SEPHORA</div>
+      <div class="banner-sub">INDEPENDENT REWARDS OFFER &bull; U.S. ONLY</div>
+    </div>
+  </header>
+
+  <!-- Single-Column Centered Lander Stack -->
+  <main class="lander-wrap">
+    <!-- Card 1: Primary Offer Card -->
+    <section class="card offer-card" aria-labelledby="offer-heading">
+      <h1 class="offer-headline" id="offer-heading">$100 Reward</h1>
+      <p class="offer-subhead">SEPHORA REWARD + POTENTIAL $100 REVIEWER BONUS</p>
+
+      <div class="info-box">
+        <p class="info-primary">
+          Give your beauty routine a fresh upgrade with an opportunity to qualify for a <strong>$100 Sephora reward</strong> through <strong>Rewards Giant USA</strong>.
+        </p>
+        <p class="info-note">
+          Eligible U.S. participants must register accurately, complete <strong>5 qualifying sponsored deals across 3 levels</strong> (some may require purchases or paid subscriptions), and pass identity verification. Registration alone does not qualify. Operated by Rewards Giant USA — <span class="disclosure-highlight">not affiliated with Sephora</span>.
+        </p>
+      </div>
+
+      <button type="button" class="cta-btn" id="claim-cta">
+        Continue to Offer
+      </button>
+    </section>
+
+    <!-- Card 2: Clear Qualification Steps -->
+    <section class="card steps-card" aria-label="How to qualify">
+      <h2 class="steps-heading">HOW TO QUALIFY</h2>
+      <ol class="steps-list">
+        <li class="step-row">
+          <span class="step-num" aria-hidden="true">1</span>
+          <div class="step-copy">
+            <span class="step-text">Register with accurate personal information</span>
+            <span class="step-sub">U.S. residents only &bull; registration alone does not qualify</span>
+          </div>
+        </li>
+        <li class="step-row">
+          <span class="step-num" aria-hidden="true">2</span>
+          <div class="step-copy">
+            <span class="step-text">Complete 5 qualifying sponsored deals</span>
+            <span class="step-sub">Across 3 required levels &bull; some may require purchases or paid subscriptions</span>
+          </div>
+        </li>
+        <li class="step-row">
+          <span class="step-num" aria-hidden="true">3</span>
+          <div class="step-copy">
+            <span class="step-text">Finish claim &amp; identity verification</span>
+            <span class="step-sub">Required to receive the initial $100 Sephora reward</span>
+          </div>
+        </li>
+        <li class="step-row">
+          <span class="step-num" aria-hidden="true">4</span>
+          <div class="step-copy">
+            <span class="step-text">Optional $100 product reviewer bonus</span>
+            <span class="step-sub">After receiving the initial reward, make an eligible purchase and submit an itemized receipt, original product photos &amp; a 100+ word review for approval</span>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <p class="micro-footer">
+      Rewards and bonuses are not guaranteed and are subject to Rewards Giant USA eligibility requirements, purchase conditions, and promotional terms. <span class="disclosure-highlight">Not affiliated with Sephora.</span>
+    </p>
+  </main>
+
+  <!-- Minimal Fallback Modal (shown only if OFFER_URL in script.js is blank) -->
+  <div class="modal-backdrop" id="claim-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-check" aria-hidden="true">&#10003;</div>
+      <h2 id="modal-title">Ready to Redirect</h2>
+      <p>Set <code>OFFER_URL</code> in <code>script.js</code> to send visitors straight to your Rewards Giant USA offer link.</p>
+      <button type="button" class="cta-btn cta-btn--sm" id="close-modal">Done</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
